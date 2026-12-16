@@ -1,0 +1,13 @@
+# Python 3.10 or newer
+torch==2.8.0
+torchvision==0.23.0
+timm==0.9.8
+huggingface_hub==0.34.4
+nnunetv2==2.8.1
+torchstain==1.4.1
+numpy==1.26.4
+opencv-python==4.11.0.86
+pillow==11.3.0
+matplotlib==3.9.4
+tqdm==4.67.3
+jupyter
